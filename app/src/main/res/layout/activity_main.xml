@@ -30,7 +30,7 @@
         android:layout_marginTop="24dp"
         android:contentDescription="Foto Pastel de Choclo"
         android:scaleType="centerCrop"
-        android:src="@android:drawable/ic_menu_gallery"
+        android:src="@drawable/pastel_choclo"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/tvTitulo" />
 
@@ -82,7 +82,7 @@
         android:layout_marginTop="16dp"
         android:contentDescription="Foto Cazuela"
         android:scaleType="centerCrop"
-        android:src="@android:drawable/ic_menu_gallery"
+        android:src="@drawable/cazuela"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/tvSubtotalPastel" />
 
